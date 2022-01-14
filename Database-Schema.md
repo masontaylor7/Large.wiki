@@ -5,6 +5,7 @@
 | id            | serial      |  primary key, not null  |
 | username | string  | not null, unique |
 | email | string | not null, unique |
+| hashPassword| integer | not null|
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
