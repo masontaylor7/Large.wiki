@@ -15,7 +15,7 @@
 * Logged in users can create/edit/delete comments on gamer-logs.
 * All users can view most recent gamer-logs comments.
 
-## 5. 
+## 5. Like Gamer-logs or Comments
 * Logged in users can like/dislike gamer-logs.
 * All users can see how many likes/dislikes on a gamer-log.
 
