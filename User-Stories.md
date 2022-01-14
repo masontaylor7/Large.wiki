@@ -98,14 +98,14 @@
 
 # Follows
 ## Create Follow
-* As a registered and authorized gamer, I want to be able follow other users, so I can read their stories in my feed.
+* As a registered and authorized gamer, I want to be able follow other users, so I can read their posts in my feed.
 ### Acceptance Criteria
 * When I'm reading a post, there will be a "follow" button next to the author's name.
 * When I click the button, the "follow" button will change to "following".
 * The author's stories will then appear on my feed.
 
 ## Delete Follow
-* As a registered and authorized gamer, I want to be able to unfollow anyone I have followed, so I can no see their stories on my feed.
+* As a registered and authorized gamer, I want to be able to unfollow anyone I have followed, so I can no longer see their posts on my feed.
 ### Acceptance Criteria
 * When I'm reading a post, there will be a "following" button next to the author's name.
 * When I click the button, the "following" button will change to "follow".
