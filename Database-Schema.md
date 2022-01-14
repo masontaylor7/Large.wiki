@@ -46,12 +46,6 @@
 | followedId | integer | not null, foreign key references Users |
 | followerId | integer | not null, foreign key references Users |
 
-## Bonus: Categories
-
-| name | data type | constraints |
-| ------------- | ------------- | --------------- |
-| id            | serial      |  primary key, not null  |
-| name | string | not null |
 
 
 
