@@ -23,7 +23,7 @@
 
 # Gamer Blogs
 ## Create Post
-* As a registered gamer, I want to be able to create my own blog on the **Large** website, so I can spread my knowledge on games.
+* As a registered gamer, I want to be able to create my own blog on the website, so I can spread my knowledge on games.
 ### Acceptance Criteria 
 * When I'm logged in there will be a "Create Blog" button.
 * When I click the button I am directed to a blog form with title field, body field, and a submit button.
