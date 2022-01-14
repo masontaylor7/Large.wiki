@@ -12,6 +12,7 @@ Schema of the PostgresQL database
 List of user stories for each feature and their respective acceptance criteria
 
 ## API Documentation
+This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
 ## Frontend Routes
 Routes that return an HTML page that the user can interact with.
