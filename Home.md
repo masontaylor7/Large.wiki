@@ -10,3 +10,8 @@ Schema of the PostgresQL database
 
 ## User Stories and Acceptance Criteria
 List of user stories for each feature and their respective acceptance criteria
+
+## API Documentation
+
+## Frontend Routes
+Routes that return an HTML page that the user can interact with.
