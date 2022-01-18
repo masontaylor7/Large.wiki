@@ -16,7 +16,6 @@
 | id            | serial      |  primary key, not null  |
 | content | text | not null |
 | userId | integer | not null, foreign key references Users |
-| categoryId | integer | foreign key references Categories |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
